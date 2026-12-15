@@ -6,3 +6,5 @@ console.log('after syncing with remote')
 console.log('version 5 overwriting prev version');
 
 console.log('version 6 from other computer');
+
+console.log('bugfixx');
